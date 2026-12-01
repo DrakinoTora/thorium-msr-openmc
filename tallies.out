@@ -1,11 +1,11 @@
- ======================>     TALLY 3: TOTAL FLUX     <======================
+ ======================>     TALLY 5: TOTAL FLUX     <======================
 
  Incoming Energy [0, 0.65)
    Total Material
-     Flux                                 23.8653 +/- 0.0600732
+     Flux                                 22.4979 +/- 0.0348161
  Incoming Energy [0.65, 100000)
    Total Material
-     Flux                                 124.477 +/- 0.037594
- Incoming Energy [100000, 2000000)
+     Flux                                 128.544 +/- 0.0445735
+ Incoming Energy [100000, 20000000)
    Total Material
-     Flux                                 45.6091 +/- 0.0185156
+     Flux                                 53.2093 +/- 0.0216376
